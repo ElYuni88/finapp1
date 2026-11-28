@@ -1,0 +1,47 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema principal de la app -->
+    <style name="Theme.FinApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/green_500</item>
+        <item name="colorPrimaryVariant">@color/green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/gray_600</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/green_700</item>
+
+        <!-- Tipografía Roboto -->
+        <item name="fontFamily">@font/font_family_roboto</item>
+        <item name="android:fontFamily">@font/font_family_roboto</item>
+
+        <!-- Tamaños de texto por defecto (puedes ajustarlos) -->
+        <item name="textAppearanceHeadline1">@style/TextAppearance.FinApp.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.FinApp.Headline2</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.FinApp.Body1</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.FinApp.Caption</item>
+    </style>
+
+    <!-- Definición de estilos de texto con jerarquía Roboto -->
+    <style name="TextAppearance.FinApp.Headline1" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/font_family_roboto</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="TextAppearance.FinApp.Headline2" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/font_family_roboto</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="TextAppearance.FinApp.Body1" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/font_family_roboto</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="TextAppearance.FinApp.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/font_family_roboto</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <!-- Tema para la pantalla Splash -->
+    <style name="Theme.FinApp.SplashScreen" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>

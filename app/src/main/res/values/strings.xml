@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">FinApp</string>
+
+    <!-- SplashScreen -->
+    <string name="loading">Loading...</string>
+    <string name="logo_desc">FinApp logo</string>
+
+    <!-- LoginActivity -->
+    <string name="email">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="sign_up">¿No tienes cuenta? Regístrate</string>
+    <string name="empty_fields">Por favor, ingresa todos los campos</string>
+    <string name="app_logo_desc">Logo de FinApp</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="header_app_name">FinApp</string>
+
+    <!-- MainActivity -->
+    <string name="welcome_message">Bienvenido a FinApp</string>
+    <string name="add_movement">Agregar movimiento</string>
+    <string name="btn_manage_categories">Gestionar Categorías</string>
+    <string name="fab_add_transaction_desc">Agregar movimiento</string>
+
+    <!-- Para el toggle hamburguesa -->
+    <string name="nav_open">Abrir menú</string>
+    <string name="nav_close">Cerrar menú</string>
+
+    <!-- Navigation Drawer (ejemplos) -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_transactions">Movimientos</string>
+    <string name="nav_categories">Categorías</string>
+    <string name="nav_reports">Reportes</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="drawer_open">Abrir menú</string>
+    <string name="drawer_close">Cerrar menú</string>
+    <string name="desc_transactions_list">Lista de movimientos financieros</string>
+
+    <!-- Diálogo de nuevo movimiento -->
+    <string name="dialog_title_add_transaction">Nuevo movimiento</string>
+    <string name="hint_description">Descripción</string>
+    <string name="hint_amount">Monto</string>
+    <string name="hint_category">Categoría</string>
+    <string name="label_income">Ingreso</string>
+    <string name="label_expense">Gasto</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- errores de validaciones -->
+    <string name="error_empty_fields">Por favor completa todos los campos.</string>
+    <string name="error_invalid_amount">Monto inválido. Debe ser un número mayor que cero.</string>
+
+    <!-- acciones exitosas -->
+    <string name="msg_transaction_added">Movimiento guardado correctamente</string>
+
+</resources>
